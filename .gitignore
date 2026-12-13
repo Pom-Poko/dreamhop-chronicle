@@ -1,0 +1,22 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Maven Wrapper
+.mvn/
+
+# Debug files
+debug_bandcamp/
+
+# Generated CSV files
+dreamhop_releases.csv
+dreamhop_tracks.csv
+dreamhop_duplicates.csv
+dreamhop_failures.csv
+
+# OS
+.DS_Store
+Thumbs.db
